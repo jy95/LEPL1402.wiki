@@ -16,6 +16,7 @@ LAST LIST UPDATE : 31/07/2019 - 10h13
 | [Fibonacci](https://github.com/jy95/LEPL1402/tree/master/Fibonacci) | Code exercise on recursive / iterative implementation of the same method  |
 | [Generics](https://github.com/jy95/LEPL1402/tree/master/Generics)| Code exercise  on a recursive structure with interfaces like Predicate / Function |
 | [Generics2](https://github.com/jy95/LEPL1402/tree/master/Generics2)| Code exercise on genericity (based on previous task) |
+| [Generics3](https://github.com/jy95/LEPL1402/tree/master/Generics3) | Code exercise on implementing logic gates using BiFunction and Function |
 | [Inheritance](https://github.com/jy95/LEPL1402/tree/master/Inheritance) | Small Code exercise (type : fill the gaps) on inheritance |
 | [MyArrayList](https://github.com/jy95/LEPL1402/tree/master/MyArrayList)| Code exercise on implementing your own version of ArrayList |
 | [Observer](https://github.com/jy95/LEPL1402/tree/master/Observer)| Code exercise on the Observer design pattern |
