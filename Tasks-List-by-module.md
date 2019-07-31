@@ -27,6 +27,7 @@
 | [CircularLL](https://github.com/jy95/LEPL1402/tree/master/CircularLL) | Code exercise on implementing a Circular linked list |
 | [Generics](https://github.com/jy95/LEPL1402/tree/master/Generics)| Code exercise  on a recursive structure with interfaces like Predicate / Function |
 | [Generics2](https://github.com/jy95/LEPL1402/tree/master/Generics2)| Code exercise on genericity (based on previous task) |
+| [Generics3](https://github.com/jy95/LEPL1402/tree/master/Generics3) | Code exercise on implementing logic gates using BiFunction and Function |
 | [Inheritance](https://github.com/jy95/LEPL1402/tree/master/Inheritance) | Small Code exercise (type : fill the gaps) on inheritance |
 | [MyArrayList](https://github.com/jy95/LEPL1402/tree/master/MyArrayList)| Code exercise on implementing your own version of ArrayList |
 | [PostScript](https://github.com/jy95/LEPL1402/tree/master/PostScript) | Code exercise on interpreter that uses operations stored in a stack |
@@ -57,4 +58,6 @@
 
 | 🔢 Task folder | :information_source: Short Description |
 |---------|------|
+| [ProducerConsumer](https://github.com/jy95/LEPL1402/tree/master/ProducerConsumer) | Code exercise on implementing the famous Producer / Consumer problem |
+| [SharedCounter](https://github.com/jy95/LEPL1402/tree/master/SharedCounter) | Code exercise on handling shared counter with threads |
 | [ThreadsIntroduction](https://github.com/jy95/LEPL1402/tree/master/ThreadsIntroduction)| Code exercise to introduce the usage of threads |
