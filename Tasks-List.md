@@ -1,4 +1,4 @@
-LAST LIST UPDATE : 26/07/2019
+LAST LIST UPDATE : 31/07/2019 - 10h13
 
 | 🔢 Task folder | :information_source: Short Description |
 |---------|------|
@@ -20,7 +20,9 @@ LAST LIST UPDATE : 26/07/2019
 | [MyArrayList](https://github.com/jy95/LEPL1402/tree/master/MyArrayList)| Code exercise on implementing your own version of ArrayList |
 | [Observer](https://github.com/jy95/LEPL1402/tree/master/Observer)| Code exercise on the Observer design pattern |
 | [PostScript](https://github.com/jy95/LEPL1402/tree/master/PostScript) | Code exercise on interpreter that uses operations stored in a stack |
+| [ProducerConsumer](https://github.com/jy95/LEPL1402/tree/master/ProducerConsumer) | Code exercise on implementing the famous Producer / Consumer problem |
 | [QueueWithStacks](https://github.com/jy95/LEPL1402/tree/master/QueueWithStacks) | Code exercise on implementing a FIFO queue using two stacks |
+| [SharedCounter](https://github.com/jy95/LEPL1402/tree/master/SharedCounter) | Code exercise on handling shared counter with threads |
 | [StackWithQueue](https://github.com/jy95/LEPL1402/tree/master/StackWithQueue) | Code exercise on implementing a LIFO stack using a queue |
 | [Streams](https://github.com/jy95/LEPL1402/tree/master/Streams)| Code exercise on function programming with Streams (Beginner) |
 | [Streams2](https://github.com/jy95/LEPL1402/tree/master/Streams2)| Code exercise on function programming with Streams (Advanced) |
